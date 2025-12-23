@@ -1,0 +1,1 @@
+select day(now()) as Day ,month(now()) as Month ,year(now()) as Year;

@@ -1,0 +1,4 @@
+set @variable1 ='Language';
+set @variable2 = 'Tamil';
+
+select concat(upper(@variable1),':',lower(@variable2)) as output;
